@@ -1,0 +1,4 @@
+# Keil Agent System — preserved multi-agent research prototype
+# The offline core and tests use only the Python standard library.
+# Original external runtime: Hermes Agent v0.23.6 (a6d60eda2a).
+# The Discord client, HTTP transport and live startup code are excluded.

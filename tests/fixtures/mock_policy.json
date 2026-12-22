@@ -1,0 +1,23 @@
+{
+  "policy_id": "synthetic-tests-only",
+  "version": "1",
+  "enabled": true,
+  "standing_consents": [],
+  "allowed_target_profiles": [
+    "default"
+  ],
+  "rules": [
+    {
+      "rule_id": "mock_fixture_only",
+      "level": 2,
+      "enabled": true,
+      "target_profile": "default",
+      "allow_patterns": [
+        "^Tạo (?:Google Docs|Todoist task) mẫu kiểm thử$"
+      ],
+      "deny_patterns": [
+        "https?://"
+      ]
+    }
+  ]
+}

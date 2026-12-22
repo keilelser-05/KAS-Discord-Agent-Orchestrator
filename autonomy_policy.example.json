@@ -1,0 +1,8 @@
+{
+  "policy_id": "offline-example",
+  "version": "1",
+  "enabled": false,
+  "standing_consents": [],
+  "allowed_target_profiles": [],
+  "rules": []
+}
