@@ -6,6 +6,7 @@
 ![Offline Tests](https://img.shields.io/badge/Offline%20Tests-41%20passed-brightgreen)
 ![Dependencies](https://img.shields.io/badge/Dependencies-Standard%20Library%20Only-informational)
 ![Status](https://img.shields.io/badge/Status-Preserved%20Research%20Prototype-lightgrey)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A preserved multi-agent research prototype exploring stateful orchestration, discussion-to-execution separation, human-in-the-loop approvals, and conversational task continuity on top of Hermes Agent primitives.
 
@@ -23,11 +24,18 @@ This repository preserves the core orchestration state machine (`connector.py`, 
 
 ## Quick Start
 
-Tested with **Python 3.12.3** on Linux using only the Python standard library (no `pip install`, no API keys, no internet connection, and no Hermes installation required).
+No `pip install`, API keys, internet connection (after cloning), or Hermes installation is required. Verified environments:
 
-From the repository root directory:
+- Python 3.11.9 on Windows
+- Python 3.12.3 on Ubuntu
+- Python 3.12.16 in an independent environment
+
+Clone the repository and run the offline demonstrations and regression suite from the repository root:
 
 ```bash
+git clone https://github.com/keilelser-05/KAS-Discord-Agent-Orchestrator.git
+cd KAS-Discord-Agent-Orchestrator
+
 # Run Demo A: Human-in-the-Loop Approval
 python3 -B examples/demo_approval.py
 
@@ -41,7 +49,7 @@ python3 -B -m unittest discover -s tests -v
 python3 -B -S -m unittest discover -s tests -v
 ```
 
-The `-B` flag avoids writing `__pycache__` bytecode files into the working tree.
+On Windows, use `python -B ...` (with `PYTHONUTF8=1` if your terminal encoding is not UTF-8). The `-B` flag avoids writing `__pycache__` bytecode files into the working tree.
 
 ## Motivation
 
@@ -215,3 +223,9 @@ The historical production codebase contained 188 test methods across 10 files, m
 ## Acknowledgements
 
 Keil Agent System was developed as an independent custom orchestration experiment built around the public RPC and Native Groups concepts of [Hermes Agent](https://github.com/NousResearch/hermes-agent) by Nous Research (MIT License; reference version `v0.23.6`, commit `a6d60eda2a`). Upstream Hermes Agent remains the work of Nous Research; this repository contains only the custom connector layer, offline regression suite, and mock demonstrations and is neither affiliated with nor endorsed by Nous Research.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+
+Upstream [Hermes Agent](https://github.com/NousResearch/hermes-agent) (referenced at `v0.23.6`, commit `a6d60eda2a`) is licensed separately under the MIT License by Nous Research; no upstream source code is redistributed in this repository.
